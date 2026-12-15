@@ -1,0 +1,13 @@
+.cfw-checkout{margin:1.5rem 0;padding:1rem;border:1px solid #d5dadf;border-radius:8px;max-width:100%;box-sizing:border-box}
+.cfw-checkout .cfw-controls{display:flex;flex-direction:column;gap:.65rem;margin-top:.75rem}
+.cfw-checkout [hidden]{display:none!important}
+.cfw-checkout select,.cfw-checkout input,.cfw-checkout button{border:1px solid #aeb8bf;border-radius:6px;min-height:44px;padding:.65rem;max-width:100%;box-sizing:border-box}
+.cfw-checkout select,.cfw-checkout input{width:100%;background:#fff;color:#202b33}
+.cfw-checkout button{cursor:pointer;background:#edf7ef;color:#143a23;white-space:normal}
+.cfw-checkout button:hover{background:#d7eedc;border-color:#22863a}
+.cfw-checkout button:focus-visible,.cfw-checkout select:focus-visible,.cfw-checkout input:focus-visible{outline:2px solid #22863a;outline-offset:2px}
+.cfw-checkout button:disabled{opacity:.6;cursor:wait}
+.cfw-checkout .cfw-picker+.cfw-picker{border-top:1px solid #d5dadf;margin-top:1rem;padding-top:1rem}
+.cfw-checkout .cfw-map{height:320px;margin-top:1rem;width:100%}
+.cfw-checkout p{overflow-wrap:anywhere;font-size:.95em}
+@media(max-width:480px){.cfw-checkout{padding:.75rem}.cfw-checkout select{font-size:16px}.cfw-checkout .cfw-map{height:280px}}
